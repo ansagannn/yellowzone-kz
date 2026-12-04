@@ -1,1 +1,4 @@
 /road-live/* https://kamera.vegvesen.no/public/:splat 200
+/live-cianjur/* https://atcs.cianjurkab.go.id:5443/LieApp/streams/:splat 200
+/live-palembang/* https://stream.palembang.go.id/:splat 200
+/live-thai/* https://streaming1.highwaytraffic.go.th/:splat 200
